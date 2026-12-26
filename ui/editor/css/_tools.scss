@@ -3,7 +3,7 @@
 
   cursor: default;
   grid-area: tools;
-  align-self: center;
+  align-self: start;
 
   button,
   .button,
@@ -26,6 +26,12 @@
 
   > * {
     margin: 0.5rem 0;
+  }
+
+  @media (min-width: at-least($x-small)) {
+    > :first-child {
+      margin-top: 0;
+    }
   }
 
   .ceval {
